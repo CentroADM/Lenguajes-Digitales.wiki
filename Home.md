@@ -5,33 +5,27 @@
    - Evaluación Final
 
 
-Proimas sesión: !!! Pensar un piloto
-
 5 Semestres
-   - Aprox 16 Clases semanales de 2 hrs
+   - 16 Clases: 1 semanal de 3 hrs (180 minutos)
 
    - Cada Clase:
-      - Teórica (25 min)
+      - Teoría (25 min)
          - Historia /
-      - Herramientas (60 min)
-      - Práctica ( 80 min )
-         - Ejercicios
-         - PROYECTO
+      - Introducción a Herramientas (55 min)
+      - Pausa (15 min)
+      - Práctica ( 85 min )
+         - Realización de Ejercicios
+         - Desarrollo de Proyecto
       - Tarea
-         - 1-2 Ejercicio      
-         - PROYECTO
+         - 1-2 Ejercicios Simples
+         - Avances de Proyecto
 
-   - Cada Semestre
-      - Herramientas
-         - 5 Sesiones de "4d"
-         - 8 Sesiones de "Web"
-         - 3 Sesiones de Otra cosa
 
 
 
 ## Módulo 1
 
-- ### Teórica
+- ### Teoría
    - #### Historia y Evolución de la Tecnología
 
       - Historia del Arte de Medios
@@ -53,7 +47,8 @@ Proimas sesión: !!! Pensar un piloto
 
 - Herramientas
    - Arduino Básico
-   - Diseño de Experiencia de Usuario (UX)
+   - Programación I
+   - Introducción al Diseño de Experiencia de Usuario (UX)
 - Práctica
    - Ejercicios de Diseño UX
    - PROYECTO: Conceptualización de un proyecto Creativo
@@ -66,7 +61,7 @@ Proimas sesión: !!! Pensar un piloto
 ## Módulo 2:
 
 
-- Teórica
+- Teoría
    - Economía / Ecosistema de la tecnología
       - Tipos de Organizaciones
          - Startup
@@ -80,11 +75,10 @@ Proimas sesión: !!! Pensar un piloto
    - Tecnología y Sustentabilidad
 - Herramientas
    - Arduino Intermedio
-   - Introducción a la Programación
+   - Programación II
    - Diseño y Programación Web (HTML/CSS)
 - Práctica
-   - Ejercicios simples
-   - Maquetado de un Sitio Web
+   - Programación Front End: Maquetado de un Sitio Web
    - PROYECTO: Planeación de un Proyecto Web
 
 
@@ -92,13 +86,16 @@ Proimas sesión: !!! Pensar un piloto
 ## Módulo 3:
 
 
-- Teórica
+- Teoría
    - Vida de un proyecto tecnológico
       - Conceptualización -> Lanzamiento -> Estrategia
    - Tecnología y Sustentabilidad
 - Herramientas
    - Código Creativo Audiovisual
-   - Programación Front End
+   - Repaso y ejercicios de:
+      - Programación I
+      - Programación II
+   - Programación Orientada a Objetos
    - Introducción a Arquitectura de Aplicaciones
    - Construcción colaborativa
       - Roles de trabajo
@@ -106,6 +103,7 @@ Proimas sesión: !!! Pensar un piloto
       - Código en equipo
 
 - Práctica
+   - Propuesta: Crear un videojuego simple
    - PROYECTO: Maquetado de Proyecto (Interfaz Visual, Interacción)
 
 -----------------
@@ -113,7 +111,7 @@ Proimas sesión: !!! Pensar un piloto
 ## Módulo 4
 
 
-- Teórica
+- Teoría
    - Uso Creativo de la Tecnoloǵia   
 
    - Temas Especializados
@@ -126,29 +124,25 @@ Proimas sesión: !!! Pensar un piloto
 - Herramientas
    - Metodología
       - Repaso trabajo en equipo
-   - Repaso y ejercicios de:
-      - Programación I
-      - Programación II
-   - Programación Orientada a Objetos
-   - Introducción a Backend
+   - Desarrollo Backend
 
 - Práctica
-   - Programación de Proyecto Web
-   - Propuesta: Crear un videojuego simple
+   - Propuesta: Programación de Aplicación Web
+
 
 
 
 ## Módulo 5
 
 
-- Teórica
+- Teoría
 - Temas Especializados
    - Seguridad Digital
    - Inteligencia Artificial
    - otros...
 
 - Herramientas
-   - Programación de Backend
+   - Arquitectura Avanzada de Aplicaciones
    - sysadmin
 
 - Práctica
