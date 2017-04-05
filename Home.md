@@ -1,13 +1,11 @@
 # Centro ADM: Lenguajes Digitales
 
-## Pensar mecanismos de Evaluación
-   - 2 - 3 Evaluaciones intermedias
-   - Evaluación Final
 
 
 5 Semestres
    - 16 Clases: 1 semanal de 3 hrs (180 minutos)
-
+   - 2 Evaluaciones intermedias
+   - Evaluación Final
    - Cada Clase:
       - Teoría (25 min)
          - Historia /
@@ -46,7 +44,7 @@
 
 
 - Herramientas
-   - Arduino Básico
+   - Arduino
    - Programación I
    - Introducción al Diseño de Experiencia de Usuario (UX)
 - Práctica
@@ -74,7 +72,7 @@
          - open source
    - Tecnología y Sustentabilidad
 - Herramientas
-   - Arduino Intermedio
+   - Expresión Artística usando tecnología
    - Programación II
    - Diseño y Programación Web (HTML/CSS)
 - Práctica
@@ -96,11 +94,7 @@
       - Programación I
       - Programación II
    - Programación Orientada a Objetos
-   - Introducción a Arquitectura de Aplicaciones
-   - Construcción colaborativa
-      - Roles de trabajo
-      - Trabajo en equipo(s)
-      - Código en equipo
+
 
 - Práctica
    - Propuesta: Crear un videojuego simple
@@ -123,7 +117,12 @@
 
 - Herramientas
    - Metodología
-      - Repaso trabajo en equipo
+   - Repaso trabajo en equipo
+   - Introducción a Arquitectura de Aplicaciones
+   - Construcción colaborativa
+      - Roles de trabajo
+      - Trabajo en equipo(s)
+      - Código en equipo
    - Desarrollo Backend
 
 - Práctica
