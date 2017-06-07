@@ -1,12 +1,6 @@
 # Centro ADM: Lenguajes Digitales
 
-5 topicos y subtopicos
-
-4 semestres
-
-
-
-- Tecnología con base en Internet
+## Tecnología con base en Internet
    - Diseño de Experiencia de Usuario
       - Conceptualización
       - Relación con usuarios
@@ -36,14 +30,14 @@
       - Interconexión via software
 
 
-- Entornos digitales actuales
+## Entornos digitales actuales
    - Entornos Inmersivos
    - Realidad Aumentada / Virtual
    - Videomapping
    - Videojuegos
    - Narrativas digitales
 
-- Futuro
+## Futuro
    - Ecosistema global de la tecnología
    - Tecnología y Sociedad
    - Inteligencia Artificial
@@ -53,7 +47,7 @@
    - Futurología
 
 
-- Arte y tecnología
+## Arte y tecnología
    - Historia del Arte de Medios
       - software art
       - Videoarte
