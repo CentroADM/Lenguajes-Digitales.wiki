@@ -1,39 +1,63 @@
 # Centro ADM: Lenguajes Digitales
 
+5 topicos y subtopicos
+
+4 semestres
 
 
-- Desarrollo Front End
-   - Diseño UX 1
-   - Desarrollo Front End
-   - Programación I
-   - Trabajo colaborativo
-   - Introducción a la Arquitectura de Aplicaciones
 
-- Desarrollo Back End
-   - Diseño UX 2
-   - Desarrollo Back End
-   - Programación II
-   - Tecnologías Web Avanzadas
-   - Arquitectura de Aplicaciones
-
-- 4D 1 (videojuegos)
-   - Introducción y análisis
-      - Tipos de Videojuegos
-         - Plataformas
-         - Destreza
-         - Shooter / Combate
-         - RPG
-   - Diseño de Lógicas de Juego
-   - Dirección de Arte para videojuegos
-   - Diseño Personajes
-   - Diseño de Paisajes
-   - Narrativa
-   - Uso de Unity
-   - Programación para Unity
-   - Diseño 3D con Blender
+- Tecnología con base en Internet
+   - Diseño de Experiencia de Usuario
+      - Conceptualización
+      - Relación con usuarios
+      - Coordinación de equipos de Desarrollo
+      - Gestión de Proyectos
+      - Arquitectura de la Información
+      - Diseño de interfaz de usuario
+      - Diseño de interacción
+      - Análisis de estadísticas
+   - Diseño Web
+      - Programación básica: HTML / CSS / Javascript
+      - Creación de una página web
+   - Plataformas y Aplicaciones Web
+      - Tipos de Aplicaciones
+      - Arquitectura Informática básica
+      - Introducción a los servicios web
+   - Aplicaciones Móviles
+      - Posibilidades para los usuarios
+      - Retos y dificultades
+      - Ventajas
+   - Redes Sociales: Big Data e interconexión
+      - Análisis estádistico
+      - Entorno comercial
+      - Interconexión via software
 
 
-- 4D 2 (videojuegos)
+- Entornos digitales actuales
+   - Entornos Inmersivos
+   - Realidad Aumentada / Virtual
+   - Videomapping
+   - Videojuegos
+   - Narrativas digitales
 
-- Arte de Medios 1
-- Arte de Medios 2
+- Futuro
+   - Ecosistema global de la tecnología
+   - Tecnología y Sociedad
+   - Inteligencia Artificial
+      - chatbots
+      - riesgos
+   - Robótica
+   - Futurología
+
+
+- Arte y tecnología
+   - Historia del Arte de Medios
+      - software art
+      - Videoarte
+      - netart
+      - hacktivism
+      - etc....
+   - Ciencia ficción
+   - Música electrónica
+   - Código Creativo
+   - Computo Físico / Arduino
