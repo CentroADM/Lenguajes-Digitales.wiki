@@ -21,6 +21,9 @@
       - Creación de una página web
    - Plataformas y Aplicaciones Web
       - Tipos de Aplicaciones
+         - Creadores de Páginas (wix, wordpress, etc)
+         - Generadores de Sitios estáticos
+         - CMS
       - Arquitectura Informática básica
       - Introducción a los servicios web
    - Aplicaciones Móviles
